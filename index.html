@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EPIC Technologies — Vision-Based Robotics for Autonomous Research</title>
+<meta name="description" content="EPIC Technologies — Vision-based robotic systems for autonomous laboratory automation. AI-powered closed-loop optimization for bioengineering, pharmaceutical research, and agricultural biotech.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" href="assets/logo-mark-white.png">
+<link rel="stylesheet" href="styles/tokens.css">
+<link rel="stylesheet" href="styles/site.css">
+</head>
+<body>
+
+<div class="bg-grid"></div>
+
+<!-- ============================================================
+     NAV
+     ============================================================ -->
+<header class="nav" id="nav">
+  <div class="nav__brand">
+    <img src="assets/logo-landscape-white-trimmed.png" alt="EPIC Technologies">
+    <span class="nav__status">System Online</span>
+  </div>
+  <ul class="nav__links">
+    <li><a href="#technology">Technology</a></li>
+    <li><a href="#applications">Applications</a></li>
+    <li><a href="#approach">Approach</a></li>
+    <li><a href="#about">About</a></li>
+  </ul>
+  <div class="nav__cta">
+    <a href="#contact" class="btn btn--ghost btn--sm" data-open-panel>
+      Contact <span class="arrow">→</span>
+    </a>
+  </div>
+</header>
+
+<main class="page">
+
+  <!-- ============================================================
+       HERO
+       ============================================================ -->
+  <section class="hero" data-screen-label="01 Hero">
+    <div class="hero__bg">
+      <div class="hero__bg-aurora"></div>
+      <div class="hero__bg-grid"></div>
+      <svg class="hero__bg-svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <radialGradient id="hero-ring-glow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#DBF911" stop-opacity="0.0"/>
+            <stop offset="75%" stop-color="#DBF911" stop-opacity="0.0"/>
+            <stop offset="100%" stop-color="#DBF911" stop-opacity="0.18"/>
+          </radialGradient>
+          <linearGradient id="hero-line" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#DBF911" stop-opacity="0"/>
+            <stop offset="0.5" stop-color="#DBF911" stop-opacity="0.55"/>
+            <stop offset="1" stop-color="#DBF911" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <!-- distant rings, centred right -->
+        <g transform="translate(1180 450)" fill="none" stroke="#FFFFFF" stroke-opacity="0.05">
+          <circle r="120"/>
+          <circle r="200"/>
+          <circle r="300"/>
+          <circle r="420"/>
+          <circle r="560"/>
+          <circle r="700"/>
+        </g>
+        <g transform="translate(1180 450)" fill="url(#hero-ring-glow)">
+          <circle r="560"/>
+        </g>
+        <!-- crosshair tick at the focus point -->
+        <g transform="translate(1180 450)" stroke="#DBF911" stroke-width="1">
+          <line x1="-14" y1="0" x2="14" y2="0"/>
+          <line x1="0" y1="-14" x2="0" y2="14"/>
+          <circle r="3" fill="#DBF911" stroke="none"/>
+          <circle r="22" fill="none" stroke-opacity="0.5"/>
+        </g>
+        <!-- subtle horizontal sweep lines -->
+        <line x1="0" y1="450" x2="1180" y2="450" stroke="url(#hero-line)" stroke-width="1"/>
+        <line x1="1180" y1="450" x2="1600" y2="450" stroke="#DBF911" stroke-opacity="0.18" stroke-width="1"/>
+        <!-- tick labels around the rings -->
+        <g font-family="JetBrains Mono, monospace" font-size="10" fill="#6B6B6B" letter-spacing="0.14em">
+          <text x="1180" y="-50" text-anchor="middle" transform="translate(0 750)">FIELD · R 560</text>
+          <text x="865" y="445" text-anchor="end">SCAN/01</text>
+          <text x="1500" y="445">SCAN/02</text>
+        </g>
+        <!-- annotation dots -->
+        <g fill="#DBF911">
+          <circle cx="930" cy="260" r="2"/>
+          <circle cx="1420" cy="180" r="2"/>
+          <circle cx="1510" cy="640" r="2"/>
+          <circle cx="880" cy="690" r="2"/>
+        </g>
+        <g stroke="#DBF911" stroke-opacity="0.35" stroke-width="1" fill="none">
+          <line x1="930" y1="260" x2="1080" y2="260"/>
+          <line x1="1420" y1="180" x2="1270" y2="260"/>
+        </g>
+      </svg>
+      <div class="hero__bg-glow"></div>
+      <div class="hero__bg-scrim"></div>
+    </div>
+
+    <div class="hero__num">01 / Index</div>
+
+    <div class="hero__inner shell">
+      <div class="hero__heading">
+        <span class="hero__eyebrow">
+          <span class="dot"></span>
+          EPIC Technologies · Munich · Laboratory Automation
+        </span>
+        <h1 class="hero__title">
+          Vision-Based Robotics for <em>Autonomous Research</em>
+        </h1>
+        <p class="hero__sub">
+          We integrate machine vision, precision robotics, and AI-driven workflows to automate laboratory processes with laboratory-grade precision and scientific reproducibility.
+        </p>
+        <div class="hero__ctas">
+          <a href="#contact" class="btn btn--primary" data-open-panel>
+            Request a deployment <span class="arrow">→</span>
+          </a>
+          <a href="#technology" class="btn btn--ghost">
+            Explore the stack
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__foot">
+        <div class="hero__meta">
+          <div class="hero__meta-item">
+            <span class="hero__meta-label">Located</span>
+            <span class="hero__meta-val">Munich, Germany</span>
+          </div>
+          <div class="hero__meta-item">
+            <span class="hero__meta-label">Focus</span>
+            <span class="hero__meta-val">Laboratory Automation</span>
+          </div>
+          <div class="hero__meta-item">
+            <span class="hero__meta-label">Method</span>
+            <span class="hero__meta-val">AI-Powered · Closed-Loop</span>
+          </div>
+        </div>
+        <div></div>
+        <button class="hero__scroll" onclick="document.getElementById('kpi').scrollIntoView({behavior:'smooth',block:'start'})">
+          <span class="bar"></span>
+          Scroll
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       KPI BAR
+       ============================================================ -->
+  <div class="kpi" id="kpi">
+    <div class="kpi__row">
+      <div class="kpi__stat">
+        <span class="kpi__key">K01 · Technology</span>
+        <span class="kpi__val"><em>04</em></span>
+        <span class="kpi__label">Core technology layers, deployable individually or as a full stack</span>
+      </div>
+      <div class="kpi__stat">
+        <span class="kpi__key">K02 · Reach</span>
+        <span class="kpi__val"><em>03</em></span>
+        <span class="kpi__label">Target industries: bioengineering, pharma, agricultural biotech</span>
+      </div>
+      <div class="kpi__stat">
+        <span class="kpi__key">K03 · Method</span>
+        <span class="kpi__val">AI</span>
+        <span class="kpi__label">Closed-loop optimisation that improves with every experiment</span>
+      </div>
+      <div class="kpi__stat">
+        <span class="kpi__key">K04 · Origin</span>
+        <span class="kpi__val">MUC</span>
+        <span class="kpi__label">Engineered in Munich, deployed in laboratories worldwide</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MANIFESTO
+       ============================================================ -->
+  <section class="manifesto" id="manifesto" data-screen-label="02 Manifesto">
+    <div class="shell">
+      <div class="section__head">
+        <span class="section__num">02 / Manifesto</span>
+        <h2 class="section__title epic-display-2">What we engineer for.</h2>
+        <p class="section__lede">
+          Three principles guide every system we deploy. They are not features — they are the floor.
+        </p>
+      </div>
+
+      <div class="manifesto__grid">
+        <article class="manifesto__cell">
+          <span class="manifesto__idx">M.01</span>
+          <h3 class="manifesto__title">Precision</h3>
+          <p class="manifesto__body">
+            Laboratory-grade robotic systems built for sterile, controlled environments. Every movement repeatable. Every measurement traceable. Scientific excellence demands exactness.
+          </p>
+        </article>
+        <article class="manifesto__cell">
+          <span class="manifesto__idx">M.02</span>
+          <h3 class="manifesto__title">Intelligence</h3>
+          <p class="manifesto__body">
+            AI-driven closed-loop optimisation that learns from every experiment. Adaptive workflows that improve over time. Your lab becomes smarter with every run.
+          </p>
+        </article>
+        <article class="manifesto__cell">
+          <span class="manifesto__idx">M.03</span>
+          <h3 class="manifesto__title">Modularity</h3>
+          <p class="manifesto__body">
+            Deploy individual technology layers or the full stack. Vision alone. Motion control. Orchestration. Data analytics. Choose your path. Scale as you grow.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ============================================================
+       TECHNOLOGY STACK
+       ============================================================ -->
+  <section class="tech" id="technology" data-screen-label="03 Technology">
+    <div class="shell">
+      <div class="section__head">
+        <span class="section__num">03 / Technology</span>
+        <h2 class="section__title epic-display-2">The stack, layer by layer.</h2>
+        <p class="section__lede">
+          Four engines. One platform. Run them independently or compose them into a full autonomous lab.
+        </p>
+      </div>
+
+      <div class="tech__grid">
+
+        <article class="tech-card">
+          <div class="tech-card__corner"></div>
+          <div class="tech-card__head">
+            <div class="tech-card__brand">
+              <b>EPIC Vision</b>
+              <span>Computer Vision Engine</span>
+            </div>
+            <span class="tech-card__id">L.01</span>
+          </div>
+          <p class="tech-card__body">
+            Real-time image capture and analysis. Sample identification, anomaly detection, quality assurance. See what matters — automated visual inspection at precision scale.
+          </p>
+          <ul class="tech-card__list">
+            <li>High-res optical systems</li>
+            <li>Real-time processing</li>
+            <li>Anomaly detection</li>
+            <li>Data logging &amp; traceability</li>
+          </ul>
+        </article>
+
+        <article class="tech-card">
+          <div class="tech-card__corner"></div>
+          <div class="tech-card__head">
+            <div class="tech-card__brand">
+              <b>EPIC Motion</b>
+              <span>Robotic Actuation</span>
+            </div>
+            <span class="tech-card__id">L.02</span>
+          </div>
+          <p class="tech-card__body">
+            Precision robotic arms designed for laboratory environments. Sterile-compatible, position-accurate, fatigue-proof. Automate sample handling, pipetting, and plate movement.
+          </p>
+          <ul class="tech-card__list">
+            <li>Sterile / cleanroom-ready</li>
+            <li>Micron-level precision</li>
+            <li>24 / 7 operation</li>
+            <li>Full path logging</li>
+          </ul>
+        </article>
+
+        <article class="tech-card">
+          <div class="tech-card__corner"></div>
+          <div class="tech-card__head">
+            <div class="tech-card__brand">
+              <b>EPIC Flow</b>
+              <span>Workflow Orchestration</span>
+            </div>
+            <span class="tech-card__id">L.03</span>
+          </div>
+          <p class="tech-card__body">
+            Adaptive orchestration engine coordinating instruments, robots, and data pipelines. Define experiments once. Execute consistently. Scale to hundreds of parallel workflows.
+          </p>
+          <ul class="tech-card__list">
+            <li>Multi-device coordination</li>
+            <li>Adaptive sequencing</li>
+            <li>Error handling &amp; recovery</li>
+            <li>Real-time monitoring</li>
+          </ul>
+        </article>
+
+        <article class="tech-card">
+          <div class="tech-card__corner"></div>
+          <div class="tech-card__head">
+            <div class="tech-card__brand">
+              <b>EPIC Data</b>
+              <span>AI &amp; Analytics</span>
+            </div>
+            <span class="tech-card__id">L.04</span>
+          </div>
+          <p class="tech-card__body">
+            End-to-end data capture, analysis, and optimisation. Machine-learning models trained on your experiments. Closed-loop improvement for reproducibility and discovery.
+          </p>
+          <ul class="tech-card__list">
+            <li>Full audit trail</li>
+            <li>ML-driven optimisation</li>
+            <li>Reproducibility scoring</li>
+            <li>Predictive analytics</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ============================================================
+       APPLICATIONS
+       ============================================================ -->
+  <section class="apps" id="applications" data-screen-label="04 Applications">
+    <div class="shell">
+      <div class="section__head">
+        <span class="section__num">04 / Applications</span>
+        <h2 class="section__title epic-display-2">Where EPIC is deployed.</h2>
+        <p class="section__lede">
+          Bioengineering today. Pharma expanding. Agricultural biotech on the roadmap. One platform, three frontiers.
+        </p>
+      </div>
+
+      <div class="apps__grid">
+
+        <article class="app-card">
+          <div class="app-card__visual">
+            <div class="app-card__corner"></div>
+            <span class="app-card__badge is-primary">Primary Focus</span>
+            <div class="viz viz--bio">
+              <!-- Bioengineering: stylized cell-dish + microbot icon -->
+              <svg viewBox="0 0 200 140" fill="none" stroke="currentColor" style="color: var(--epic-lime);" stroke-width="1.25">
+                <circle cx="100" cy="70" r="56" stroke-opacity="0.6"/>
+                <circle cx="100" cy="70" r="40" stroke-opacity="0.35"/>
+                <circle cx="100" cy="70" r="24" stroke-opacity="0.2"/>
+                <circle cx="78" cy="58" r="3" fill="currentColor"/>
+                <circle cx="118" cy="64" r="2.5" fill="currentColor"/>
+                <circle cx="92" cy="82" r="4" fill="currentColor"/>
+                <circle cx="112" cy="86" r="2" fill="currentColor"/>
+                <circle cx="84" cy="74" r="2.5" fill="currentColor"/>
+                <line x1="20" y1="20" x2="50" y2="20" stroke="currentColor" stroke-opacity="0.4"/>
+                <line x1="20" y1="20" x2="20" y2="50" stroke="currentColor" stroke-opacity="0.4"/>
+                <text x="20" y="135" font-family="JetBrains Mono" font-size="8" fill="currentColor" fill-opacity="0.5">PLATE-A · 96W</text>
+              </svg>
+            </div>
+          </div>
+          <div class="app-card__body">
+            <h3 class="app-card__title">Bioengineering</h3>
+            <p class="app-card__desc">
+              Cell culture automation, bioreactor monitoring, sample preparation, and bioprocess optimisation. Accelerate your bioengineering workflows.
+            </p>
+            <ul class="app-card__list">
+              <li>Cell culture automation</li>
+              <li>Sample monitoring</li>
+              <li>Bioprocess control</li>
+              <li>Bioreactor integration</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="app-card">
+          <div class="app-card__visual">
+            <div class="app-card__corner"></div>
+            <span class="app-card__badge">Expanding</span>
+            <div class="viz viz--pharma">
+              <!-- Pharma: stylized vials + line chart -->
+              <svg viewBox="0 0 200 140" fill="none" stroke="currentColor" style="color: var(--epic-lime);" stroke-width="1.25">
+                <rect x="32" y="40" width="14" height="64" stroke-opacity="0.5"/>
+                <rect x="32" y="40" width="14" height="22" fill="currentColor" fill-opacity="0.15"/>
+                <rect x="56" y="50" width="14" height="54" stroke-opacity="0.5"/>
+                <rect x="56" y="50" width="14" height="34" fill="currentColor" fill-opacity="0.15"/>
+                <rect x="80" y="32" width="14" height="72" stroke-opacity="0.5"/>
+                <rect x="80" y="32" width="14" height="14" fill="currentColor" fill-opacity="0.15"/>
+                <polyline points="115,90 130,72 145,80 160,55 175,42" stroke-opacity="0.85"/>
+                <circle cx="115" cy="90" r="2.5" fill="currentColor"/>
+                <circle cx="130" cy="72" r="2.5" fill="currentColor"/>
+                <circle cx="145" cy="80" r="2.5" fill="currentColor"/>
+                <circle cx="160" cy="55" r="2.5" fill="currentColor"/>
+                <circle cx="175" cy="42" r="2.5" fill="currentColor"/>
+                <line x1="110" y1="110" x2="180" y2="110" stroke-opacity="0.3"/>
+                <text x="32" y="125" font-family="JetBrains Mono" font-size="8" fill="currentColor" fill-opacity="0.5">DOSE-RESP · 24h</text>
+              </svg>
+            </div>
+          </div>
+          <div class="app-card__body">
+            <h3 class="app-card__title">Pharmaceutical Research</h3>
+            <p class="app-card__desc">
+              Drug discovery acceleration, compound screening, formulation optimisation, and regulatory compliance through full traceability and reproducibility.
+            </p>
+            <ul class="app-card__list">
+              <li>Drug discovery pipelines</li>
+              <li>High-throughput screening</li>
+              <li>Compound management</li>
+              <li>Formulation optimisation</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="app-card">
+          <div class="app-card__visual">
+            <div class="app-card__corner"></div>
+            <span class="app-card__badge">Roadmap</span>
+            <div class="viz viz--ag">
+              <!-- AgBio: stylized leaf + dna helix -->
+              <svg viewBox="0 0 200 140" fill="none" stroke="currentColor" style="color: var(--epic-lime);" stroke-width="1.25">
+                <path d="M 100 110 C 100 80, 80 60, 60 50 C 75 80, 80 100, 100 110 Z" stroke-opacity="0.6"/>
+                <path d="M 100 110 C 100 80, 120 60, 140 50 C 125 80, 120 100, 100 110 Z" stroke-opacity="0.6"/>
+                <line x1="100" y1="40" x2="100" y2="110" stroke-opacity="0.4"/>
+                <line x1="30" y1="38" x2="65" y2="22" stroke-opacity="0.5"/>
+                <line x1="30" y1="58" x2="65" y2="42" stroke-opacity="0.3"/>
+                <line x1="135" y1="22" x2="170" y2="38" stroke-opacity="0.5"/>
+                <line x1="135" y1="42" x2="170" y2="58" stroke-opacity="0.3"/>
+                <circle cx="30" cy="38" r="2" fill="currentColor"/>
+                <circle cx="65" cy="22" r="2" fill="currentColor"/>
+                <circle cx="170" cy="38" r="2" fill="currentColor"/>
+                <circle cx="135" cy="22" r="2" fill="currentColor"/>
+                <text x="32" y="125" font-family="JetBrains Mono" font-size="8" fill="currentColor" fill-opacity="0.5">GENOME-SCREEN · v3.2</text>
+              </svg>
+            </div>
+          </div>
+          <div class="app-card__body">
+            <h3 class="app-card__title">Agricultural Biotech</h3>
+            <p class="app-card__desc">
+              Plant genomics, seed analysis, trait screening, and agricultural research automation. Opening new frontiers in precision agriculture.
+            </p>
+            <ul class="app-card__list">
+              <li>Plant genomics</li>
+              <li>Seed analysis</li>
+              <li>Trait screening</li>
+              <li>Phenotyping automation</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       APPROACH
+       ============================================================ -->
+  <section class="approach" id="approach" data-screen-label="05 Approach">
+    <div class="shell">
+      <div class="section__head">
+        <span class="section__num">05 / Approach</span>
+        <h2 class="section__title epic-display-2">Four steps from inquiry to autonomy.</h2>
+        <p class="section__lede">
+          We don't ship a black box. We embed alongside your team, integrate with what you already run, and hand back a lab that compounds knowledge.
+        </p>
+      </div>
+    </div>
+
+    <div class="approach__steps">
+      <div class="approach__step">
+        <span class="approach__num">01</span>
+        <h4 class="approach__title">Observe</h4>
+        <p class="approach__body">
+          Understand your laboratory workflows, pain points, and research objectives. We start with on-site time, not slide decks.
+        </p>
+        <span class="approach__connector"></span>
+      </div>
+      <div class="approach__step">
+        <span class="approach__num">02</span>
+        <h4 class="approach__title">Automate</h4>
+        <p class="approach__body">
+          Deploy EPIC systems tailored to your specific applications and instruments. Vision, motion, flow, data — any combination.
+        </p>
+        <span class="approach__connector"></span>
+      </div>
+      <div class="approach__step">
+        <span class="approach__num">03</span>
+        <h4 class="approach__title">Integrate</h4>
+        <p class="approach__body">
+          Connect with your existing laboratory information systems and data infrastructure seamlessly. No rip-and-replace.
+        </p>
+        <span class="approach__connector"></span>
+      </div>
+      <div class="approach__step">
+        <span class="approach__num">04</span>
+        <h4 class="approach__title">Optimise</h4>
+        <p class="approach__body">
+          AI learns from your experiments, continuously improving reproducibility and accelerating discovery, run after run.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ============================================================
+       WHY EPIC
+       ============================================================ -->
+  <section class="why" id="about" data-screen-label="06 About">
+    <div class="shell">
+      <div class="why__layout">
+        <div class="why__head">
+          <span class="section__num">06 / Why EPIC</span>
+          <h2 class="epic-display-2">Built laboratory-native by Munich engineers.</h2>
+          <p>
+            Not a generic robotics platform retrofitted for science. EPIC is engineered from the bench up — sterile-compatible, traceable end-to-end, and modular enough to scale with your programme.
+          </p>
+        </div>
+        <ul class="why__list">
+          <li class="why__item">
+            <span class="why__check">[+]</span>
+            <span class="why__text">Laboratory-native design by Munich engineering</span>
+            <span class="why__idx">W.01</span>
+          </li>
+          <li class="why__item">
+            <span class="why__check">[+]</span>
+            <span class="why__text">Modular deployment: single layers or full stack</span>
+            <span class="why__idx">W.02</span>
+          </li>
+          <li class="why__item">
+            <span class="why__check">[+]</span>
+            <span class="why__text">Full traceability and audit trails</span>
+            <span class="why__idx">W.03</span>
+          </li>
+          <li class="why__item">
+            <span class="why__check">[+]</span>
+            <span class="why__text">Scientific reproducibility at the core</span>
+            <span class="why__idx">W.04</span>
+          </li>
+          <li class="why__item">
+            <span class="why__check">[+]</span>
+            <span class="why__text">Sterile- and cleanroom-compatible systems</span>
+            <span class="why__idx">W.05</span>
+          </li>
+          <li class="why__item">
+            <span class="why__check">[+]</span>
+            <span class="why__text">AI-driven closed-loop optimisation</span>
+            <span class="why__idx">W.06</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PARTNERS
+       ============================================================ -->
+  <section class="partners">
+    <div class="partners__head">
+      <div>
+        <span class="section__num">07 / Research</span>
+        <h3 class="partners__title">In partnership with leading research institutions.</h3>
+      </div>
+      <span class="partners__sub">8 active collaborations</span>
+    </div>
+    <div class="partners__strip">
+      <div class="partners__cell" title="DLR · German Aerospace Center"><img src="assets/partners/dlr-dc.png" alt="DLR"></div>
+      <div class="partners__cell" title="Fraunhofer"><img src="assets/partners/fraunhofer.png" alt="Fraunhofer"></div>
+      <div class="partners__cell" title="Hochschule"><img src="assets/partners/hochschule.png" alt="Hochschule"></div>
+      <div class="partners__cell" title="BDC"><img src="assets/partners/bdc.png" alt="BDC"></div>
+      <div class="partners__cell" title="University of York"><img src="assets/partners/york.png" alt="York"></div>
+      <div class="partners__cell" title="UTP"><img src="assets/partners/utp.png" alt="UTP"></div>
+      <div class="partners__cell" title="Projektträger Jülich"><img src="assets/partners/ptj.png" alt="PtJ"></div>
+      <div class="partners__cell" title="Scientific Advisory Board"><img src="assets/partners/sab.png" alt="SAB"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA
+       ============================================================ -->
+  <section class="cta" id="contact" data-screen-label="08 Contact">
+    <div class="cta__bg"></div>
+    <div class="cta__inner">
+      <h2 class="cta__title">
+        Ready to automate your <em>laboratory?</em>
+      </h2>
+      <div class="cta__side">
+        <p>
+          Contact us to discuss your automation needs and explore how EPIC Technologies can accelerate your research.
+        </p>
+        <div class="cta__actions">
+          <a href="#" class="btn btn--primary" data-open-panel>
+            Get Started <span class="arrow">→</span>
+          </a>
+          <a href="/cdn-cgi/l/email-protection#cba2a5ada48baebba2a8e6bfaea8a3a5a4a7a4aca2aeb8e5afae" class="btn btn--ghost">
+            <span class="__cf_email__" data-cfemail="a1c8cfc7cee1c4d1c8c28cd5c4c2c9cfcecdcec6c8c4d28fc5c4">[email&#160;protected]</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       IMPRESSUM
+       ============================================================ -->
+  <section class="impressum" id="impressum">
+    <div class="shell">
+      <div class="section__head section__head--col">
+        <span class="section__num">09 / Impressum (Legal Notice)</span>
+      </div>
+
+      <div class="impressum__grid">
+        <div class="impressum__col">
+          <h4>Company</h4>
+          <p>EPIC Technologies GmbH</p>
+          <p>Munich, Germany</p>
+        </div>
+        <div class="impressum__col">
+          <h4>Register &amp; Liability</h4>
+          <p>Register: Amtsgericht München (Registration pending)</p>
+          <p>Supervisory Authority: Bayerisches Landesamt für Datenschutzaufsicht (BayLDA)</p>
+        </div>
+        <div class="impressum__col">
+          <h4>Contact</h4>
+          <p>Email: <a href="/cdn-cgi/l/email-protection#4920272f26092c39202a643d2c2a21272625262e202c3a672d2c"><span class="__cf_email__" data-cfemail="2c45424a436c495c454f0158494f44424340434b45495f024849">[email&#160;protected]</span></a></p>
+          <p>Privacy: <a href="/cdn-cgi/l/email-protection#e292908b9483819ba287928b81cf9687818a8c8d8e8d858b8791cc8687"><span class="__cf_email__" data-cfemail="6f1f1d06190e0c162f0a1f060c421b0a0c070100030008060a1c410b0a">[email&#160;protected]</span></a></p>
+        </div>
+        <div class="impressum__col">
+          <h4>Canonical</h4>
+          <p><a href="https://epic-robotics.ai/">epic-robotics.ai</a></p>
+          <p>© 2026 EPIC Technologies GmbH</p>
+        </div>
+      </div>
+
+      <div class="impressum__legal">
+        <h4>Intellectual Property &amp; Liability</h4>
+        <p>
+          All content on this website, including text, graphics, logos, and software, is the property of EPIC Technologies GmbH or its content suppliers and is protected by international copyright laws. Reproduction, distribution, transmission, or storage of any content is prohibited without explicit written consent. This website is provided "as-is" without warranties. EPIC Technologies GmbH shall not be liable for any damages resulting from the use or inability to use this website or its content.
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="foot">
+  <div class="foot__brand-block">
+    <div class="foot__brand">
+      <img src="assets/logo-landscape-white-trimmed.png" alt="EPIC Technologies">
+      <p class="foot__mission">
+        Vision-based robotic systems for autonomous research. Munich-engineered. Laboratory-native. AI-optimised.
+      </p>
+    </div>
+    <div class="foot__cols">
+      <div class="foot__col">
+        <h5>Technology</h5>
+        <ul>
+          <li><a href="#technology">EPIC Vision</a></li>
+          <li><a href="#technology">EPIC Motion</a></li>
+          <li><a href="#technology">EPIC Flow</a></li>
+          <li><a href="#technology">EPIC Data</a></li>
+        </ul>
+      </div>
+      <div class="foot__col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#applications">Applications</a></li>
+          <li><a href="#contact" data-open-panel>Contact</a></li>
+          <li><a href="#impressum">Impressum</a></li>
+        </ul>
+      </div>
+      <div class="foot__col">
+        <h5>Reach Us</h5>
+        <ul>
+          <li><a href="/cdn-cgi/l/email-protection#e48d8a828ba481948d87c99081878c8a8b888b838d8197ca8081"><span class="__cf_email__" data-cfemail="224b4c444d6247524b410f5647414a4c4d4e4d454b47510c4647">[email&#160;protected]</span></a></li>
+          <li><a href="/cdn-cgi/l/email-protection#dcacaeb5aabdbfa59cb9acb5bff1a8b9bfb4b2b3b0b3bbb5b9aff2b8b9"><span class="__cf_email__" data-cfemail="29595b405f484a50694c59404a045d4c4a41474645464e404c5a074d4c">[email&#160;protected]</span></a></li>
+          <li>Munich, Germany</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="foot__bottom">
+    <p>© 2026 EPIC Technologies GmbH · All rights reserved</p>
+    <p>Canonical: <a href="https://epic-robotics.ai/">epic-robotics.ai</a></p>
+  </div>
+</footer>
+
+<!-- ============================================================
+     CONTACT PANEL (vanilla)
+     ============================================================ -->
+<div class="panel-overlay" id="panel-overlay">
+  <aside class="panel" role="dialog" aria-label="Contact EPIC Technologies" id="panel">
+    <div class="panel__head">
+      <span class="panel__num">Contact / Start</span>
+      <button class="panel__close" id="panel-close" aria-label="Close">✕</button>
+    </div>
+    <div id="panel-form">
+      <h2>Let's talk automation.</h2>
+      <p>Tell us about your lab, your workflows, and the bottleneck you'd like EPIC to remove. We respond within two working days.</p>
+      <form class="form" id="contact-form">
+        <div class="field">
+          <span>Name</span>
+          <input type="text" name="name" placeholder="Dr. Jane Doe" required>
+        </div>
+        <div class="field">
+          <span>Organisation</span>
+          <input type="text" name="org" placeholder="University / Company" required>
+        </div>
+        <div class="field">
+          <span>Work email</span>
+          <input type="email" name="email" placeholder="jane@institute.de" required>
+        </div>
+        <div class="field">
+          <span>Focus area</span>
+          <select name="focus" required>
+            <option value="">Select…</option>
+            <option>Bioengineering</option>
+            <option>Pharmaceutical Research</option>
+            <option>Agricultural Biotech</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <span>What would you like to automate?</span>
+          <textarea name="message" rows="4" placeholder="Describe your workflow, throughput, and instruments…"></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary">Send enquiry <span class="arrow">→</span></button>
+      </form>
+    </div>
+    <div id="panel-sent" style="display:none;">
+      <div class="panel__sent">
+        <div class="panel__check">✓</div>
+        <h2>Received.</h2>
+        <p>Thank you. A member of our team will reach out within two working days to schedule a discovery call.</p>
+      </div>
+    </div>
+  </aside>
+</div>
+
+<!-- Tweaks panel mounts here -->
+<div id="tweaks-root"></div>
+
+<!-- ============================================================
+     SCRIPTS
+     ============================================================ -->
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+  // Nav: scroll-state
+  (function () {
+    const nav = document.getElementById('nav');
+    const onScroll = () => {
+      nav.classList.toggle('is-scrolled', window.scrollY > 24);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  })();
+
+  // Contact panel
+  (function () {
+    const overlay = document.getElementById('panel-overlay');
+    const close   = document.getElementById('panel-close');
+    const form    = document.getElementById('contact-form');
+    const fwrap   = document.getElementById('panel-form');
+    const sent    = document.getElementById('panel-sent');
+    document.querySelectorAll('[data-open-panel]').forEach(el => {
+      el.addEventListener('click', (e) => {
+        e.preventDefault();
+        overlay.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+    const hide = () => {
+      overlay.classList.remove('is-open');
+      document.body.style.overflow = '';
+      setTimeout(() => { fwrap.style.display = ''; sent.style.display = 'none'; if (form) form.reset(); }, 400);
+    };
+    close.addEventListener('click', hide);
+    overlay.addEventListener('click', (e) => { if (e.target === overlay) hide(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') hide(); });
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        fwrap.style.display = 'none';
+        sent.style.display = '';
+      });
+    }
+  })();
+</script>
+
+<!-- React for Tweaks panel only -->
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="scripts/tweaks-panel.jsx"></script>
+<script type="text/babel" src="scripts/tweaks.jsx"></script>
+
+</body>
+</html>
